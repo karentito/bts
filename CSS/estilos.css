@@ -1,0 +1,495 @@
+/* ==================================================
+   PROYECTO BTS
+   CSS PRINCIPAL
+   ================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    background-color: #f5f3f8;
+    color: #222;
+}
+/* HEADER */
+.encabezado {
+    background: #160b25;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+.encabezado h1 {
+    font-size: 3rem;
+    letter-spacing: 0.3em;
+}
+.encabezado p {
+    font-style: italic;
+}
+/* NAVEGACIÓN */
+.navegacion {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    margin-top: 1.5rem;
+}
+.navegacion ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    list-style: none;
+}
+.navegacion a {
+    color: white;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    transition: 0.3s;
+}
+.navegacion a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 0.5rem;
+}
+/* HERO */
+.hero {
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image:
+        linear-gradient(
+            rgba(20, 10, 30, 0.65),
+            rgba(20, 10, 30, 0.65)
+        ),
+        url("../images/bts.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 2rem;
+    gap:20px
+}
+.hero p{
+    color:white;
+}
+.hero-contenido {
+    max-width: 700px;
+    text-align: center;
+    color: white;
+}
+.hero h2 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    color: white;
+}
+/* BOTÓN */
+.boton {
+    font-size: 15px;
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.2rem 1rem;
+    background-color: #8e44ad;
+    color: white;
+    border-radius: 0.7rem;
+    text-decoration: none;
+    transition: transform 0.3s, background-color 0.3s;
+}
+.boton:hover {
+    background-color: #6c3483;
+    transform: translateY(-3px);
+}
+/* HISTORIA */
+.historia {
+    width: 90%;
+    max-width: 1100px;
+    margin: 3rem auto;
+}
+.historia h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.historia article {
+    background-color: white;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 1rem;
+    border-left: 5px solid #8e44ad;
+}
+/* ASIDE */
+.destacado {
+    width: 90%;
+    max-width: 900px;
+    margin: 3rem auto;
+}
+.informacion {
+    background-color: rgba(142, 68, 173, 0.12);
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-top: 1rem;
+}
+/* MENSAJE */
+.mensaje {
+    width: 90%;
+    margin: 3rem auto;
+    text-align: center;
+}
+.mensaje article {
+    padding: 3rem;
+    background-color: #160b25;
+    color: white;
+    border-radius: 1rem;
+}
+/* FOOTER */
+.pie {
+    background-color: #160b25;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+::selection {
+    background-color: #8e44ad;
+    color: white;
+}
+@media (max-width: 700px) {
+    .encabezado h1 {
+        font-size: 2rem;
+    }
+    .navegacion ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+}
+/* ==================================================
+   PÁGINA DE INTEGRANTES
+   ================================================== */
+.titulo-pagina {
+    text-align: center;
+    padding: 4rem 2rem 2rem;
+}
+.titulo-pagina h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.integrantes {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.tarjeta {
+    width: 30%;
+    min-width: 250px;
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 1rem;
+    padding: 1rem;
+    box-sizing: border-box;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.2);
+}
+/* IMÁGENES */
+.tarjeta img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 0.7rem;
+}
+/* CONTENIDO */
+.contenido-tarjeta {
+    padding: 1rem 0.5rem;
+}
+.tarjeta:first-child {
+    border-top: 5px solid #8e44ad;
+}
+.tarjeta:last-child {
+    border-bottom: 5px solid #8e44ad;
+}
+.tarjeta h3 + .rol {
+    color: #8e44ad;
+    font-weight: 600;
+}
+.tarjeta .contenido-tarjeta p {
+    margin-top: 0.7rem;
+}
+.integrantes > article {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+.integrante-rm {
+    order: -1;
+}
+.integrante-rm {
+    align-self: stretch;
+}
+/* ASIDE */
+.dato-extra {
+    position: relative;
+    width: 85%;
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: rgba(142, 68, 173, 0.1);
+    border-radius: 1rem;
+    text-align: center;
+}
+.dato-extra h2::after {
+    content: " ✦";
+    font-size: 1rem;
+}
+.dato-extra::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    background-color: #8e44ad;
+    transform: rotate(45deg);
+}
+.navegacion a:focus {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+.navegacion a:active {
+    transform: scale(0.95);
+}
+.navegacion a:visited {
+    color: #d7bde2;
+}
+/* RESPONSIVE */
+@media (max-width: 800px) {
+    .tarjeta {
+        width: 45%;
+    }
+}
+@media (max-width: 600px) {
+    .tarjeta {
+        width: 100%;
+    }
+    .titulo-pagina h2 {
+        font-size: 2rem;
+    }
+}
+/* ==================================================
+   PÁGINA DE MÚSICA
+   ================================================== */
+.albumes {
+    width: 90%;
+    max-width: 1100px;
+    margin: 2rem auto 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.albumes > h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+.album1{
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 1rem;
+    padding: 2rem;
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
+    background-image:
+        url("../images/loveyourself.jpg");
+    & h3 {
+        font-size: 1.7rem;
+        margin-bottom: 0.7rem;
+        color: #6c3483;
+    }
+    & p {
+        line-height: 1.7;
+    }
+    & .canciones {
+        margin-top: 1rem;
+        padding-left: 1.5rem;
+    }
+}
+.album2{
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 1rem;
+    padding: 2rem;
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
+    background-image:
+        url("../images/mapoftheseul.jpg");
+    & h3 {
+        font-size: 1.7rem;
+        margin-bottom: 0.7rem;
+        color: #6c3483;
+    }
+    & p {
+        line-height: 1.7;
+    }
+    & .canciones {
+        margin-top: 1rem;
+        padding-left: 1.5rem;
+    }
+}
+.album3{
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 1rem;
+    padding: 2rem;
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
+    background-image:
+        url("../images/be.jpg");
+    & h3 {
+        font-size: 1.7rem;
+        margin-bottom: 0.7rem;
+        color: #6c3483;
+    }
+    & p {
+        line-height: 1.7;
+    }
+    & .canciones {
+        margin-top: 1rem;
+        padding-left: 1.5rem;
+    }
+}
+.album:hover {
+    transform: translateX(8px);
+    border-color: #8e44ad;
+}
+a[target="_blank"] {
+    display: inline-block;
+    margin-top: 1rem;
+}
+.album h3 ~ .canciones {
+    border-left: 4px solid #8e44ad;
+    padding-left: 1.5rem;
+}
+.canciones {
+    color: #555;
+}
+.album .canciones {
+    color: #6c3483;
+}
+p {
+    font-size: 1rem;
+}
+.rol {
+    font-size: 1.1rem;
+}
+#texto-especial {
+    font-size: 1.3rem;
+}
+.album {
+    color: inherit;
+}
+.album p {
+    color: inherit;
+}
+
+.frase-final {
+    color: initial;
+}
+
+.dato-musical {
+    color: unset;
+}
+.frase-final p {
+    color: #8e44ad !important;
+}
+.reproduccion {
+    position: relative;
+    width: 90%;
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2rem;
+    text-align: center;
+    background-color: rgba(142, 68, 173, 0.1);
+    border-radius: 1rem;
+}
+.reproduccion::before {
+    content: "♪";
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 2rem;
+}
+.enlace-musica {
+    padding: 0.8rem 1.5rem;
+    background-color: #8e44ad;
+    color: white;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    transition: 0.3s;
+}
+.enlace-musica:hover {
+    background-color: #6c3483;
+}
+/* DATO MUSICAL */
+.dato-musical {
+    width: 85%;
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2rem;
+    text-align: center;
+    background-color: #160b25;
+    color: white;
+    border-radius: 1rem;
+}
+/* FRASE FINAL */
+.frase-final {
+    text-align: center;
+    margin: 3rem auto;
+    padding: 2rem;
+    font-size: 1.2rem;
+}
+.volver-arriba {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #8e44ad;
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+.volver-arriba:hover {
+    transform: scale(1.1);
+}
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .album {
+        padding: 1.3rem;
+    }
+    .reproduccion,
+    .dato-musical {
+        width: 90%;
+    }
+}
